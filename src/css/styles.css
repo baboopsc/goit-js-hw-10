@@ -1,0 +1,61 @@
+/**
+  |============================
+  | include css partials with
+  | default @import url()
+  |============================
+*/
+/* Common styles */
+@import url('./reset.css');
+@import url('./base.css');
+@import url('./container.css');
+@import url('./animations.css');
+
+/* Sections style */
+@import url('./header.css');
+@import url('./vite-promo.css');
+@import url('./badges.css');
+@import url('./back-link.css');
+@import url('./footer.css');
+
+/* Timer styles - Add this to your styles.css or base.css */
+
+/* First row: Input and Button */
+#datetime-picker {
+  padding: 6px 10px;
+  font-size: 22px;
+  min-width: 300px;
+  margin-right: 10px;
+}
+
+button[data-start] {
+  padding: 6px 12px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Timer display - Second row */
+.timer {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.timer .field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.timer .value {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.timer .label {
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
